@@ -38,7 +38,7 @@ The dataset was provided by VirtualWorks for internship practice.
 
 ## Project Files
 - `churn_starter.ipynb` – Jupyter Notebook containing the analysis.
-- `churn_analysis_report.docx` – Final project report.
+- `churn_report_template.docx` – Final project report.
 - `chart1_contract.png` – Churn by contract type.
 - `chart2_tenure.png` – Churn by tenure group.
 - `chart3_payment.png` – Churn by payment method.
